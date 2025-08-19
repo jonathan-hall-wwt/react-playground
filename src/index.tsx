@@ -1,15 +1,19 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Rectangles from './Rectangles';
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
+let items: string[] = []
+for (let i = 0; i < 10; i++) {
+  items.push('a')
+}
 root.render(
   <React.StrictMode>
-    <App />
+    <Rectangles items={items} />
   </React.StrictMode>
 );
 

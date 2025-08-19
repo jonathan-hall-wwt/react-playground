@@ -1,0 +1,44 @@
+
+.root {
+    background-color: purple;
+}
+
+.rectangle-panel {
+    display: flex;
+    flex-direction: column;
+    background-color: purple;
+    min-height: 100vh;
+}
+  
+.rectangle-header {
+    height: 100px;
+    display: flex;
+    font-size: calc(10px + 2vmin);
+    color: white;
+    justify-content: center;
+}
+
+.rectangle-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-flow: row;
+    background-color: purple;
+    min-height: 500px;
+    flex-grow: initial;
+    flex-wrap: wrap;
+}
+
+.rectangle {
+    background-color: blue;
+    width: 200px;
+    height: 100px;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.rectangle:hover {
+    background-color: aquamarine;
+    box-shadow: #282c34;
+}
