@@ -1,9 +1,10 @@
 import './Rectangle.css';
 import Rectangle from './Rectangle';
+import { Person } from './DataFetcher'
 
 
 type RectangleProps = {
-    items: string[];
+    items: Person[];
   };
   
 
@@ -16,8 +17,8 @@ function Rectangles(props: RectangleProps) {
         </p>
       </header>
     <div className="rectangle-container" >
-        {props.items.map(_ => (
-            <Rectangle />
+        {props.items.map(item => (
+            <Rectangle person={item}/>
         ))}
     </div>
     </div>

@@ -40,5 +40,34 @@
 
 .rectangle:hover {
     background-color: aquamarine;
-    box-shadow: #282c34;
+}
+
+.rectangle-text {
+    color: white;
+    text-align: center;
+}
+
+.rectangle:hover .rectangle-text {
+    background-color: aquamarine;
+    color: gray;
+}
+
+.rectangle:hover .view-info-text {
+    color: gray;
+}
+
+.view-info-button {
+    border-width: none;
+    border-style: hidden;
+    background-color: transparent;
+    align-self: center;
+}
+
+.view-info-text {
+    color: white;
+    text-align: center;
+}
+
+.view-info-button:hover .view-info-text {
+    color: black;
 }

@@ -3,14 +3,12 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import reportWebVitals from './reportWebVitals';
 import Rectangles from './Rectangles';
+import fetchData, { Person } from './DataFetcher'
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
-let items: string[] = []
-for (let i = 0; i < 10; i++) {
-  items.push('a')
-}
+let items: Person[] = fetchData();
 root.render(
   <React.StrictMode>
     <Rectangles items={items} />
